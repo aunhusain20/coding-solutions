@@ -50,7 +50,7 @@ Output: 4
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
 **Memory:** 8.8 MB (beats 80.66%)  
-**Submitted:** 2026-12-03T17:47:34.928Z  
+**Submitted:** 2026-12-03T17:48:08.462Z  
 
 ```c
 
